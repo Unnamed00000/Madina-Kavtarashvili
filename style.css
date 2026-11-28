@@ -267,17 +267,6 @@ h2 { margin: 0; font-size: clamp(2.1rem, 4vw, 3.55rem); line-height: 1.04; lette
   user-select: text;
 }
 .contact-arrow { margin-left: auto; color: var(--cyan); }
-.construction-notice {
-  display: flex;
-  align-items: flex-start;
-  gap: .8rem;
-  margin-top: 2.25rem;
-  padding-top: 1.35rem;
-  border-top: 1px solid #37546c;
-}
-.construction-notice .icon { color: var(--cyan); margin-top: .05rem; }
-.construction-notice strong { font-size: .9rem; }
-.construction-notice p { max-width: 53rem; margin: .35rem 0 0; color: #c5d9e6; font-size: .9rem; line-height: 1.65; }
 .footer-inner {
   min-height: 4.5rem;
   display: flex;
